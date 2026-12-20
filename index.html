@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maintenance Crew — Boat maintenance, on your terms.</title>
-  <meta name="description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Schedule service, track parts, keep your boat&rsquo;s specs and ask Siri about them. No account, no tracking.">
+  <meta name="description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Import your spreadsheet or survey, schedule service, track parts, and ask Siri about your boat&rsquo;s specs. No account, no tracking.">
   <meta property="og:title" content="Maintenance Crew">
-  <meta property="og:description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Schedule service, track parts, keep your boat&rsquo;s specs and ask Siri about them. No account, no tracking.">
+  <meta property="og:description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Import your spreadsheet or survey, schedule service, track parts, and ask Siri about your boat&rsquo;s specs. No account, no tracking.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://maintenancecrew.app">
   <link rel="stylesheet" href="style.css">
@@ -46,7 +46,7 @@
             </span>
           </a>
         </div>
-        <p class="trust-note"><strong>Everything stays on your device.</strong> No account, no tracking — and we never sell your data.</p>
+        <p class="trust-note"><strong>Your records stay on your device.</strong> No account, no tracking — and we never sell your data.</p>
         <span class="price-note">Annual subscription &middot; Family Sharing &middot; iCloud Sync</span>
       </div>
       <div class="hero-phones">
@@ -305,8 +305,60 @@
       </ol>
     </section>
 
-    <section class="features" id="knowledge-ask">
+    <section class="features" id="onboarding-import">
       <span class="section-heading">New</span>
+      <h2 class="section-title">Bring what you already know.</h2>
+
+      <div class="feature-grid">
+        <div class="feature-cluster">
+          <span class="section-heading">Import</span>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg>
+            </div>
+            <h3>Start from the spreadsheet you already keep.</h3>
+            <p>Open your Excel or CSV file, or paste the cells, and a step-by-step wizard turns its tabs into systems, parts, specs, schedules and history. It reads repeat intervals from your formulas and notes, and nothing is saved until you tap Import. Bring in an updated copy later and it shows what&rsquo;s new or changed, and never deletes anything.</p>
+          </div>
+          <ul class="feature-list">
+            <li class="feature-list-item">
+              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
+              <span><strong>Import a marine survey.</strong> The survey is read on your device, with no AI step. Findings are sorted into Safety, Leaks &amp; structure, Wear &amp; service, and Cosmetic &amp; paperwork, and each becomes a Boat Project, a job already done, or a skip.</span>
+            </li>
+            <li class="feature-list-item">
+              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+              <span><strong>Identifiers stay masked.</strong> If you choose Sort with AI for a spreadsheet tab, the identifier columns the app recognizes, like serial numbers and hull IDs, are masked on your device first. Sorting on the device sends nothing.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-cluster">
+          <span class="section-heading">Systems &amp; manuals</span>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2"/><circle cx="5" cy="18" r="1"/></svg>
+            </div>
+            <h3>The systems boats like yours carry.</h3>
+            <p>Pick your hull, engine, length and use, and Systems Aboard lists what boats like yours usually have aboard. Answer Yes, No or Not sure, and every Yes becomes a system. Walk the Boat goes area by area, and a photo of a nameplate or breaker panel adds hints.</p>
+          </div>
+          <ul class="feature-list">
+            <li class="feature-list-item">
+              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+              <span><strong>A library that knows each manual.</strong> Service, Owner&rsquo;s, Install, Datasheet: every document gets a type and a card with its equipment and page links. Whole-boat documents live on a Boat reference shelf.</span>
+            </li>
+            <li class="feature-list-item">
+              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+              <span><strong>More from every manual.</strong> Fuse ratings, lubricants, operating limits, part numbers and torque, plus care items you give a cadence, like Before layup.</span>
+            </li>
+            <li class="feature-list-item">
+              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z"/><path d="M9 13h6M9 17h6M9 9h3"/></svg></span>
+              <span><strong>Send only the pages that matter.</strong> With your own API key, the app suggests which pages of a manual to parse and shows the estimated cost first.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="knowledge-ask">
+      <span class="section-heading">Vessel knowledge</span>
       <h2 class="section-title">Know your boat. Ask about it.</h2>
 
       <div class="feature-grid">
