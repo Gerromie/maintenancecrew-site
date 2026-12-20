@@ -13,7 +13,7 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: November 2026</p>
+    <p class="meta">Last updated: December 2026</p>
 
     <p>Maintenance Crew is designed around a simple principle: your boat's data belongs to you. This policy describes precisely what data the app uses and what leaves your device.</p>
 
@@ -43,12 +43,19 @@
 
     <p><strong>Reverse geocoding (place names).</strong> When the app resolves a human-readable place name from your coordinates &mdash; for example, "Anacortes, WA" &mdash; it uses Apple's MapKit reverse-geocoding service (<code>MKReverseGeocodingRequest</code>). This sends your coordinates to Apple's servers to look up the place name. This network call is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>. If you do not want your coordinates sent to Apple for this purpose, you can decline location access when the app requests it.</p>
 
-    <h2>AI parsing for PDF manuals</h2>
-    <p>Maintenance Crew includes an optional feature that parses maintenance schedules and part numbers from PDF engine manuals. There are two ways to use it, and both are optional:</p>
+    <h2>AI features with your own key</h2>
+    <p>Maintenance Crew includes optional features that use an AI provider to read PDF engine manuals, identify what you import, and sort a spreadsheet. There are two ways to parse a manual, and both are optional:</p>
 
     <p><strong>AI Assistant (paste flow).</strong> By default, the app generates a structured prompt that you copy and paste into any AI chat tool you already use, then paste the response back to import the results. Used this way, <strong>the app does not send your PDF content anywhere</strong> &mdash; no data is transmitted by Maintenance Crew, and no AI account or key is required.</p>
 
-    <p><strong>Automatic parsing with your own key.</strong> If you choose to add your own AI provider API key in Settings, the app can parse a manual automatically by sending that PDF directly to the AI provider using your key. This is the one case in which the app itself transmits your manual content to an outside service. Your key is stored only in your device's Keychain; the request is billed to your own account; and the developer neither receives your key nor has any access to the content or the response. What the provider does with the content is governed by that provider's own privacy policy. If you never add a key, this path never runs.</p>
+    <p><strong>Features that use your own key.</strong> The app makes an AI request <strong>only when you have saved your own AI provider API key</strong> in Settings. Each request goes directly from your device to the provider using your key; your key is stored only in your device's Keychain, the request is billed to your own account, and the developer neither receives your key nor has any access to the content or the response. With a key saved, these are the cases in which the app itself transmits your content to an outside service:</p>
+    <ul>
+      <li><strong>Parse a manual.</strong> When you choose automatic parsing, the app sends that PDF to the provider to extract the maintenance schedule.</li>
+      <li><strong>Identify an imported manual.</strong> This runs automatically on every manual you import while a key is saved. The app sends the file's name and the text of its first few pages, and when the manual has no readable text, its first five pages as a PDF, so the provider can tell what the document is and what equipment it names.</li>
+      <li><strong>Guess factory equipment.</strong> Off unless you turn it on in Boat Profile. When it is on, the app sends your boat's make, model and year, your Boat Type answers and the names of the checklist items. Identifiers it recognizes in the make or model, such as serial numbers or hull IDs, are replaced with &bull;&bull;&bull;&bull; on your device first.</li>
+      <li><strong>Sort with AI (spreadsheet import).</strong> Only if you choose it for a tab on the <em>Sort your sheet with AI?</em> screen. The app sends that tab's name, its column names and its rows. Identifiers it recognizes, such as serial numbers, MMSI, hull IDs and beacon IDs, are replaced with &bull;&bull;&bull;&bull; on your device before anything is sent. The spreadsheet file itself is never uploaded. Choosing <em>On this device only</em> or <em>I'll sort it myself</em> sends nothing.</li>
+    </ul>
+    <p>What the provider does with the content is governed by that provider's own privacy policy. If you never add a key, none of this runs.</p>
 
     <p>PDF files are stored at the location you choose on your device, using a security-scoped bookmark. The app also stores a SHA-256 hash of the file in its local database for change detection.</p>
 
@@ -61,6 +68,12 @@
 
     <h2>Reading text from your records and photos</h2>
     <p>Found in Your Records suggests facts about your boat by reading your own logs, task notes, parts, schedules and manuals, and the text in a photo of a data plate or manual page if you add one. This reading happens entirely on your device. Photo text is recognized with Apple's on-device frameworks, and no AI model is used. Nothing is sent to Maintenance Crew or any other service, and a suggestion only becomes a fact if you keep it.</p>
+
+    <h2>Importing a marine survey</h2>
+    <p>Survey import reads a survey PDF entirely on your device. No AI model or other service is used, and nothing from the survey is sent to Maintenance Crew. While the import is in progress, the app keeps a copy of the PDF on your device only: it is excluded from device backups and iCloud sync, shown with names and identifiers masked, and deleted when the import ends or the boat is deleted. The facts, systems, jobs and Boat Projects you choose to import are stored like any others, and sync if you use iCloud sync or share the boat.</p>
+
+    <h2>Systems Aboard photos</h2>
+    <p>In Systems Aboard you can add a photo of an equipment nameplate or a breaker panel to suggest systems. The text in the photo is recognized on your device with Apple's on-device frameworks, and the photo itself is not saved. A make, model or serial number it finds is saved to the system only when you tap Save, and a serial number is never shown on the photo screen or written to the app's logs.</p>
 
     <h2>Private facts</h2>
     <p>You can mark any fact Private, and identifiers such as a hull ID, MMSI, registration or beacon ID found in your records are suggested as Private automatically. Private keeps a value out of Spotlight, out of what you send with Share, out of crewmate activity notices, and out of Siri answers until you tap Show. Private does not hide a value from crewmates: it still syncs to everyone you share that boat with, and they can see it in the app.</p>
@@ -98,7 +111,7 @@
       <li><strong>Apple iCloud Backup</strong> &mdash; your device data may be included in Apple's encrypted iCloud Backup if you have that feature enabled. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple iCloud Sync (optional)</strong> &mdash; your app data, including photos, is stored in your own iCloud private database when you enable the optional sync feature. The values of your boat's facts are end-to-end encrypted. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple CloudKit sharing (optional)</strong> &mdash; when you share a boat with a crewmate, that one boat's data, including its photos, is transmitted through iCloud to the people you invite. Private and invite-only. Governed by Apple's Privacy Policy.</li>
-      <li><strong>Your chosen AI provider (optional)</strong> &mdash; only if you add your own API key, the app sends a PDF manual you choose to that provider using your key to parse it automatically. Governed by that provider's privacy policy.</li>
+      <li><strong>Your chosen AI provider (optional)</strong> &mdash; only if you add your own API key, the app uses that key to send the provider a PDF manual you parse, the name and first pages of each manual you import, your boat's make, model and year if you turn on Guess factory equipment, and the rows of a spreadsheet tab you choose to sort with AI (recognized identifiers replaced on your device first). Governed by that provider's privacy policy.</li>
       <li><strong>Apple Siri (optional)</strong> &mdash; when you ask Siri about your boat or tell it a fact, Apple handles the request; the answer comes from the records on your device, and Private values are withheld until you tap Show. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple MapKit reverse geocoding</strong> &mdash; GPS coordinates are sent to Apple's servers to resolve place names, only when you record a Ship's Log entry with location enabled. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple Calendar (optional)</strong> &mdash; if you enable calendar sync, service and expiry dates are written to Apple Calendar with write-only access you grant. Governed by Apple's Privacy Policy.</li>
