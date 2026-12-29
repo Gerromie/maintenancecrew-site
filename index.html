@@ -1,644 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Maintenance Crew — Boat maintenance, on your terms.</title>
-  <meta name="description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Import your spreadsheet or survey, schedule service, track parts, and ask Siri about your boat&rsquo;s specs. No account, no tracking.">
-  <meta property="og:title" content="Maintenance Crew">
-  <meta property="og:description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Import your spreadsheet or survey, schedule service, track parts, and ask Siri about your boat&rsquo;s specs. No account, no tracking.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://maintenancecrew.app">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maintenance Crew — Boat maintenance, on your terms.</title>
+<meta name="description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Import your spreadsheet or survey, schedule service, track parts, and ask Siri about your boat&rsquo;s specs. No account, no tracking.">
+<meta property="og:title" content="Maintenance Crew">
+<meta property="og:description" content="A boat-maintenance tracker for iPhone, iPad, and Mac. Import your spreadsheet or survey, schedule service, track parts, and ask Siri about your boat&rsquo;s specs. No account, no tracking.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maintenancecrew.app">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="landing">
-
-  <div class="container">
-
-    <header class="topbar">
-      <a href="/" class="brand">
-        <img src="assets/app-icon-1024.png" alt="">
-        <span class="wordmark">Maintenance Crew</span>
-      </a>
-      <nav>
-        <a href="about.html">About</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="disclaimer.html">Terms</a>
-      </nav>
-    </header>
-
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow">For iPhone, iPad &amp; Mac</span>
-        <h1>Boat maintenance,<br>on your terms.</h1>
-        <p class="lede">
-          Owning a boat is a labor of love. Maintenance Crew helps you stay ahead of it — scheduled services, spare parts, and the manuals that tell you when and how — so you spend more time on the water.
-        </p>
-        <div class="cta">
-          <a class="badge-app-store" href="https://apps.apple.com/us/app/maintenance-crew/id6764087857">
-            <svg class="apple" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M17.564 13.097c-.026-2.692 2.196-3.985 2.296-4.047-1.252-1.831-3.198-2.082-3.886-2.108-1.654-.168-3.226.974-4.066.974-.838 0-2.13-.949-3.503-.922-1.802.026-3.466 1.05-4.396 2.667-1.876 3.252-.478 8.053 1.345 10.687.893 1.288 1.957 2.738 3.353 2.685 1.346-.054 1.854-.872 3.479-.872 1.626 0 2.083.872 3.507.846 1.45-.026 2.367-1.312 3.252-2.605 1.026-1.494 1.45-2.949 1.474-3.024-.032-.014-2.829-1.086-2.855-4.281zM14.94 5.06c.742-.9 1.243-2.151 1.106-3.4-1.07.045-2.367.715-3.135 1.612-.689.795-1.293 2.069-1.131 3.292 1.196.092 2.418-.604 3.16-1.504z"/>
-            </svg>
-            <span class="badge-label">
-              <small>Download on the</small>
-              <strong>App Store</strong>
-            </span>
-          </a>
-        </div>
-        <p class="trust-note"><strong>Your records stay on your device.</strong> No account, no tracking — and we never sell your data.</p>
-        <span class="price-note">Annual subscription &middot; Family Sharing &middot; iCloud Sync</span>
-      </div>
-      <div class="hero-phones">
-        <img src="assets/screen-knowledge-iphone.png" alt="Knowledge for Sea Lavender: dimensions and hull facts marked Recorded, with air draft and thru-hull locations still to fill">
-        <img src="assets/screen-dashboard-iphone.png" alt="Dashboard with what needs you, what's due soon, and the work in progress">
-        <img src="assets/screen-manual-iphone.png" alt="The Change engine oil schedule with its page of the engine manual open">
-      </div>
-    </section>
-
-    <section class="stories">
-      <span class="section-heading">Sound familiar?</span>
-      <h2 class="section-title">However you use a boat, there&rsquo;s a way this fits.</h2>
-      <div class="story-wrap">
-        <div class="story-stack" aria-hidden="true"></div>
-        <!-- All six entries are real markup in a scroll-snapping row: the site ships no
-             JavaScript (enforced by StaticSiteValidation_test.testNoExternalResources), so
-             the text must be readable, selectable, and indexable without it. Swipe, scroll,
-             and the numbered links below all move between entries natively. -->
-        <div class="story-book">
-          <article class="story-page" id="story-1" aria-label="Entry 1 of 6">
-            <div class="story-page-content">
-              <div class="story-page-head">
-                <span class="story-no">No. 01</span>
-                <span class="story-tag">THE PROJECT</span>
-              </div>
-              <h3>One job, a dozen small steps.</h3>
-              <p>Boat Projects holds a repair or upgrade across every session you give it. The note you leave mid-job is right where you left it next time, and the parts a task needs are attached before you can forget which one it was.</p>
-            </div>
-            <a class="story-fold" href="#story-2" aria-label="Next entry"></a>
-          </article>
-          <article class="story-page" id="story-2" aria-label="Entry 2 of 6">
-            <div class="story-page-content">
-              <div class="story-page-head">
-                <span class="story-no">No. 02</span>
-                <span class="story-tag">THE PARTNER</span>
-              </div>
-              <h3>Two owners, one logbook.</h3>
-              <p>Invite a crewmate to your boat and every entry they log &mdash; the part they ordered, the fix they found &mdash; lands in your own Ship&rsquo;s Log, attributed to them, with a quiet nudge the moment something changes.</p>
-            </div>
-            <a class="story-fold" href="#story-3" aria-label="Next entry"></a>
-          </article>
-          <article class="story-page" id="story-3" aria-label="Entry 3 of 6">
-            <div class="story-page-content">
-              <div class="story-page-head">
-                <span class="story-no">No. 03</span>
-                <span class="story-tag">THE MANUAL</span>
-              </div>
-              <h3>What the manufacturer says, one tap away.</h3>
-              <p>Drop in an owner&rsquo;s manual and the schedule, intervals, and parts list come out the other side &mdash; with the page reference sitting right on the task, so you can jump straight to the paragraph that explains it.</p>
-            </div>
-            <a class="story-fold" href="#story-4" aria-label="Next entry"></a>
-          </article>
-          <article class="story-page" id="story-4" aria-label="Entry 4 of 6">
-            <div class="story-page-content">
-              <div class="story-page-head">
-                <span class="story-no">No. 04</span>
-                <span class="story-tag">SEASON START</span>
-              </div>
-              <h3>Everything checked before you shove off.</h3>
-              <p>Safety gear, registration, insurance, and anything overdue roll up into one departure-readiness read, and the calendar lays out what&rsquo;s due this month &mdash; before you&rsquo;ve even pulled the cover off.</p>
-            </div>
-            <a class="story-fold" href="#story-5" aria-label="Next entry"></a>
-          </article>
-          <article class="story-page" id="story-5" aria-label="Entry 5 of 6">
-            <div class="story-page-content">
-              <div class="story-page-head">
-                <span class="story-no">No. 05</span>
-                <span class="story-tag">LAY-UP</span>
-              </div>
-              <h3>Put her away right, remember it next spring.</h3>
-              <p>Log the winterizing jobs as you go and note where you stopped. Next season&rsquo;s dashboard picks up exactly where lay-up left off &mdash; nothing relies on memory from six months ago.</p>
-            </div>
-            <a class="story-fold" href="#story-6" aria-label="Next entry"></a>
-          </article>
-          <article class="story-page" id="story-6" aria-label="Entry 6 of 6">
-            <div class="story-page-content">
-              <div class="story-page-head">
-                <span class="story-no">No. 06</span>
-                <span class="story-tag">THE PASSAGE</span>
-              </div>
-              <h3>A weekend, a season, or the whole coast.</h3>
-              <p>Tell the Trip Planner your crew and your days out, and it turns that into a shopping list before you leave the dock. Head out, and Passage Companion tracks it against what&rsquo;s actually aboard &mdash; quiet until something&rsquo;s genuinely running short.</p>
-            </div>
-            <a class="story-fold" href="#story-1" aria-label="Next entry"></a>
-          </article>
-        </div>
-        <nav class="story-nav" aria-label="Entries">
-          <div class="story-dots">
-            <a href="#story-1" aria-label="Go to entry 1 of 6"><span>1</span></a>
-            <a href="#story-2" aria-label="Go to entry 2 of 6"><span>2</span></a>
-            <a href="#story-3" aria-label="Go to entry 3 of 6"><span>3</span></a>
-            <a href="#story-4" aria-label="Go to entry 4 of 6"><span>4</span></a>
-            <a href="#story-5" aria-label="Go to entry 5 of 6"><span>5</span></a>
-            <a href="#story-6" aria-label="Go to entry 6 of 6"><span>6</span></a>
-          </div>
-        </nav>
-        <p class="story-count">6 entries &mdash; swipe, scroll, or pick one above.</p>
-      </div>
-    </section>
-
-    <section class="features">
-      <span class="section-heading">What you can do</span>
-      <h2 class="section-title">A calm, organized place for everything your boat needs.</h2>
-
-      <div class="feature-grid">
-        <div class="feature-cluster">
-          <span class="section-heading">Stay ahead of the work</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg>
-            </div>
-            <h3>Plan ahead. Stay ahead.</h3>
-            <p>Set up oil changes, impeller swaps, zinc rotations, and any other recurring service. Quick-pick chips fill in common intervals. The dashboard surfaces what's overdue, what's in progress, and what's coming up — while everyday "daily basics" stay calm and out of the way.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
-              <span><strong>See it coming on a calendar.</strong> A month and week view shows what's due, with export to Apple Calendar or Google Calendar.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14l2 2 4-4"/></svg></span>
-              <span><strong>Pull schedules from PDFs.</strong> Drop in an owner's manual and let AI extract the maintenance schedule and parts list.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 10h16M4 14h16M4 18h10"/><path d="M17.5 17l1.5 1.5 3-3"/></svg></span>
-              <span><strong>Log a whole day at once.</strong> Tick off a whole session of finished jobs in one pass, parts and hours included.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 21s6-5.5 6-10a6 6 0 0 0-12 0c0 4.5 6 10 6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></span>
-              <span><strong>Map your maintenance locations.</strong> Every completed job can carry a location and plots on a chart, with the busiest spots standing out.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg></span>
-              <span><strong>Leave yourself a note before it's finished.</strong> Jot down progress on a job that isn't done yet — it'll be waiting exactly as you left it.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
-              <span><strong>Find it without knowing its name.</strong> Search turns up the right scheduled task right from the Log Maintenance form, even when you can't remember exactly what it's called.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l2 2"/></svg></span>
-              <span><strong>Follow up on any job.</strong> Add a follow-up to any Ship&rsquo;s Log entry, in days, months or years &mdash; &ldquo;rebed this cleat in 10 years&rdquo; is one tap.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M3 17h18"/><path d="M5 17l2-6h10l2 6"/><path d="M12 11V4"/></svg></span>
-              <span><strong>Every haul-out.</strong> Bottom paint, cutless bearing, thru-hulls: jobs that wait for the boat to come out gather on a Haul-out List when it does.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/><path d="M3 4h2l2.5 11h11L21 7H6.2"/></svg></span>
-              <span><strong>Buy ahead.</strong> Give a service kit a lead time and it lands on Buy now before the service is due, so the parts are aboard in time.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">Parts, stores &amp; provisions</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 8h10M7 12h6"/></svg>
-            </div>
-            <h3>Track every spare part.</h3>
-            <p>Catalog parts by name, part number, and supplier. Ship's Store learns how fast you actually burn through each part and flags what to reorder before your next haul — fast-moving spares rise to the top of the list.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4"/></svg></span>
-              <span><strong>Know where everything is.</strong> Organize spares by stow location and move them between locations as you use them.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M9 3h6l2 2h4v3H3V5h4z"/><circle cx="12" cy="14" r="4"/><rect x="3" y="5" width="18" height="16" rx="2"/></svg></span>
-              <span><strong>Scan a part from its packaging.</strong> On-device recognition fills in the manufacturer, name, and part number — no typing.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="6" y="9" width="12" height="11" rx="2"/><path d="M9 9V6a3 3 0 0 1 6 0v3M9 14h6"/></svg></span>
-              <span><strong>Stock the galley.</strong> Track food, water, fuel, and supplies against a par level, or a simple Good, Low, or Out.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h16M4 17h7"/><circle cx="18" cy="7" r="2"/><circle cx="14" cy="17" r="2"/></svg></span>
-              <span><strong>Provision for a passage.</strong> Forecast what you'll need for a trip and build the shopping list for what's short.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">Safe &amp; ready to go</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <h3>Track safety gear.</h3>
-            <p>PFDs, flares, fire extinguishers, EPIRBs, and batteries get their own schedules and expiry reminders — driven by the printed date or an inspection interval. Safety items are interleaved with maintenance by due date on the dashboard, never buried in a separate list.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
-              <span><strong>Never miss a renewal.</strong> Registration and insurance renewal dates surface in your due list and departure check.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-              <span><strong>Know you're ready to leave the dock.</strong> Safety gear, provisions, and overdue service roll up into one departure-readiness score.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">Yours alone</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-            </div>
-            <h3>Stays on your boat, not our servers.</h3>
-            <p>Your records live on your device — there's no account to make and nothing of yours on a server we run. We don't track you and we don't run analytics. Turn on iCloud Sync and everything stays current across your own Apple devices, and with the crewmates you invite to a boat.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="17" cy="18" r="2.5"/><path d="M8.2 10.8l6.6-3.6M8.2 13.2l6.6 3.6"/></svg></span>
-              <span><strong>Share a boat with your crew.</strong> Invite a crewmate to collaborate — private and invite-only, never a public link.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
-              <span><strong>Add photos to anything.</strong> Attach photos to vessels, parts, and schedules — they sync right along with the record.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="10" rx="2"/><path d="M16 10h4l2 2v4h-6"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>
-              <span><strong>Works offline.</strong> Your records and parsed manuals are always available, with no signal required — only parsing a new manual needs a connection.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="journey">
-      <span class="section-heading">How it fits together</span>
-      <h2 class="section-title">Plan a passage, start to finish.</h2>
-      <p class="journey-lede">
-        The Trip Planner and Passage Companion are two halves of the same passage: plan it before you leave, then let the app watch it once you're underway — both reading the same galley, so nothing drifts out of sync between them.
-      </p>
-      <ol class="journey-steps">
-        <li class="journey-step">
-          <span class="journey-step-num">1</span>
-          <h3>Plan the trip.</h3>
-          <p>Tell the Trip Planner your crew, your days at sea, and how far you'll be from a resupply. It forecasts every consumable with a use rate against what's aboard and builds a shopping list for anything short.</p>
-        </li>
-        <li class="journey-step">
-          <span class="journey-step-num">2</span>
-          <h3>Head out, and let Passage Companion take over.</h3>
-          <p>Tap "We're off" and Passage Companion freezes what's aboard as your departure baseline, then tracks it against how your crew is actually burning through it — no daily logging required. It only speaks up when something's genuinely running short, or it hasn't heard from you in a few days. Fuel is tracked the same way, by engine hours instead of the calendar.</p>
-        </li>
-        <li class="journey-step">
-          <span class="journey-step-num">3</span>
-          <h3>Bring a crewmate along.</h3>
-          <p>Share a boat and every entry your crewmate logs syncs straight to your own Ship's Log, attributed to them. A brief notice appears the moment they make a change, wherever you're working in the app — and a durable Partner Activity feed on the Dashboard lets you catch up on their full history any time you open it, not just the instant it happens.</p>
-        </li>
-        <li class="journey-step">
-          <span class="journey-step-num">4</span>
-          <h3>Handle the one-off jobs and the paperwork.</h3>
-          <p>A repair that only happens once doesn't need a recurring schedule — create a one-time task with a target date, attach the part it needs, and it lands on your calendar and shopping list like anything else. And when a marina or a border crossing asks for your registration or insurance, it's a couple of taps away, photo included.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section class="features" id="onboarding-import">
-      <span class="section-heading">New</span>
-      <h2 class="section-title">Bring what you already know.</h2>
-
-      <div class="feature-grid">
-        <div class="feature-cluster">
-          <span class="section-heading">Import</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg>
-            </div>
-            <h3>Start from the spreadsheet you already keep.</h3>
-            <p>Open your Excel or CSV file, or paste the cells, and a step-by-step wizard turns its tabs into systems, parts, specs, schedules and history. It reads repeat intervals from your formulas and notes, and nothing is saved until you tap Import. Bring in an updated copy later and it shows what&rsquo;s new or changed, and never deletes anything.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
-              <span><strong>Import a marine survey.</strong> The survey is read on your device, with no AI step. Findings are sorted into Safety, Leaks &amp; structure, Wear &amp; service, and Cosmetic &amp; paperwork, and each becomes a Boat Project, a job already done, or a skip.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
-              <span><strong>Identifiers stay masked.</strong> If you choose Sort with AI for a spreadsheet tab, the identifier columns the app recognizes, like serial numbers and hull IDs, are masked on your device first. Sorting on the device sends nothing.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">Systems &amp; manuals</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2"/><circle cx="5" cy="18" r="1"/></svg>
-            </div>
-            <h3>The systems boats like yours carry.</h3>
-            <p>Pick your hull, engine, length and use, and Systems Aboard lists what boats like yours usually have aboard. Answer Yes, No or Not sure, and every Yes becomes a system. Walk the Boat goes area by area, and a photo of a nameplate or breaker panel adds hints.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
-              <span><strong>A library that knows each manual.</strong> Service, Owner&rsquo;s, Install, Datasheet: every document gets a type and a card with its equipment and page links. Whole-boat documents live on a Boat reference shelf.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
-              <span><strong>More from every manual.</strong> Fuse ratings, lubricants, operating limits, part numbers and torque, plus care items you give a cadence, like Before layup.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z"/><path d="M9 13h6M9 17h6M9 9h3"/></svg></span>
-              <span><strong>Send only the pages that matter.</strong> With your own API key, the app suggests which pages of a manual to parse and shows the estimated cost first.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="features" id="knowledge-ask">
-      <span class="section-heading">Vessel knowledge</span>
-      <h2 class="section-title">Know your boat. Ask about it.</h2>
-
-      <div class="feature-grid">
-        <div class="feature-cluster">
-          <span class="section-heading">Knowledge</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
-            </div>
-            <h3>The numbers you keep looking up.</h3>
-            <p>Draft, oil capacity, the impeller part number, prop size &mdash; keep them on one page for the boat and on each system. Gaps show as prompts, never a score, with a Before haul-out list and a Before a passage list.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/><path d="M8.5 11l2 2 3-3"/></svg></span>
-              <span><strong>Found in Your Records.</strong> Maintenance Crew reads your logs, notes, parts and manuals, or a photo of a data plate, and suggests facts. Nothing becomes a fact until you keep it.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>
-              <span><strong>Every fact shows where it came from.</strong> A manual page, a log entry, a photo &mdash; and when a value changes, the old one stays as dated history.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
-              <span><strong>Private when it should be.</strong> Mark a hull ID or a gate code Private, and it stays out of search, the Share sheet and Siri answers. Crewmates on a shared boat still see it.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">Ask, Siri &amp; Spotlight</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14"/><path d="M12 17h.01"/></svg>
-            </div>
-            <h3>&ldquo;What&rsquo;s the prop shaft diameter?&rdquo;</h3>
-            <p>Ask Siri and Maintenance Crew answers from your boat&rsquo;s own records, with a &ldquo;How I know&rdquo; line naming where the answer came from. When something was never written down, the answer says Not recorded.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3"/></svg></span>
-              <span><strong>Tell Siri, too.</strong> &ldquo;Tell Maintenance Crew the chain length is 60 metres&rdquo; saves a fact after you confirm it.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>
-              <span><strong>Ask in the app.</strong> On devices with Apple Intelligence, Ask Maintenance Crew answers questions about your boat right in the app.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
-              <span><strong>Specs in Spotlight.</strong> Search your boat&rsquo;s specs from the Home Screen. Private facts and identifiers like a hull ID never show up there.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="features" id="layup-tenders">
-      <span class="section-heading">On the hard</span>
-      <h2 class="section-title">Laid up for the season. Tender in tow.</h2>
-
-      <div class="feature-grid">
-        <div class="feature-cluster">
-          <span class="section-heading">Layup</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M3 17h18"/><path d="M5 17l2-6h10l2 6"/><path d="M8 21v-4M16 21v-4"/><path d="M12 11V4"/></svg>
-            </div>
-            <h3>Hauled out, in refit, or winterized.</h3>
-            <p>Tell Maintenance Crew the boat is laid up and pick which systems go quiet. Their jobs stop nagging you about being overdue, and the reminders stop &mdash; until you&rsquo;re ready to go back in.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/><path d="M3 3l18 18"/></svg></span>
-              <span><strong>Quiet, not forgotten.</strong> Quieted jobs keep their real due dates, marked Laid Up, so nothing disappears.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-              <span><strong>Safety stays on.</strong> Safety gear and anything with an expiry date never go quiet.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/><path d="M17 15l2 2 3-3"/></svg></span>
-              <span><strong>A Launch List for relaunch.</strong> When you&rsquo;re ready, see what came due while you were away and add the jobs to Boat Projects in one tap.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">Tenders</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M2 14h12l-2 4H4z"/><path d="M14 16h3"/><path d="M17 12h5l-1.5 4H17z"/></svg>
-            </div>
-            <h3>The dinghy belongs to the boat.</h3>
-            <p>Mark a dinghy or runabout as the tender of your boat, and it sits right underneath it in your vessel list &mdash; with its own systems, its own jobs, and its own history.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-              <span><strong>Ready together.</strong> Your boat&rsquo;s Readiness shows each tender&rsquo;s status alongside its own score.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span>
-              <span><strong>Synced like everything else.</strong> The link follows your boats through iCloud to your other devices.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="features" id="milestones-wishlist">
-      <span class="section-heading">Plan ahead</span>
-      <h2 class="section-title">Work towards something. Buy it when the price is right.</h2>
-
-      <div class="feature-grid">
-        <div class="feature-cluster">
-          <span class="section-heading">Milestones</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>
-            </div>
-            <h3>A trip, a launch, the boat show.</h3>
-            <p>Name what you&rsquo;re working towards and tag the jobs and purchases that have to happen first. Maintenance Crew keeps count &mdash; jobs done, things bought, days to go.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 12l4 4 8-8"/><path d="M14 16h6M17 13v6"/></svg></span>
-              <span><strong>Counts you can trust.</strong> Jobs done and things bought are tallied separately, so a finished job never hides an unbought life raft.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
-              <span><strong>A nudge, three weeks out.</strong> If anything&rsquo;s still open as the day gets close, the Dashboard says so &mdash; once.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
-              <span><strong>On the Calendar.</strong> Dated milestones sit on a Horizon rail and flag their day on the month grid.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span>
-              <span><strong>Next year, in one tap.</strong> A finished milestone offers to start next year&rsquo;s with the same name.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">Wishlist</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
-            </div>
-            <h3>The things you want, not the things you&rsquo;re due.</h3>
-            <p>A place on the shopping list for the big-ticket and nice-to-have buys &mdash; a life raft, collapsible fenders, a new chartplotter &mdash; ranked by how much you want them, not by a due date.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span>
-              <span><strong>Buy on sight, Planned, or Someday.</strong> Three tiers, set by you. No prices or budgets, by design.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 8l8 8"/></svg></span>
-              <span><strong>Tied to the work.</strong> Tag a wish to a Boat Project or a milestone, and the project shows what&rsquo;s linked and what&rsquo;s still short.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></span>
-              <span><strong>Bought, with Undo.</strong> Bought items move into a collapsible group you can put back from.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M6 6L5 3H2"/></svg></span>
-              <span><strong>Right on the shopping list.</strong> Wishes have their own section next to the parts you&rsquo;re short, so one trip to the chandlery covers both.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="features" id="tanks-trends">
-      <span class="section-heading">Tanks &amp; trends</span>
-      <h2 class="section-title">Know what's in every tank. See where it's going.</h2>
-
-      <div class="feature-grid">
-        <div class="feature-cluster">
-          <span class="section-heading">Every tank, mapped</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="3"/><path d="M7 13h10M10 4V2M14 4V2"/></svg>
-            </div>
-            <h3>One engine, two tanks, no guessing which is which.</h3>
-            <p>However your fuel and water are actually plumbed — two tanks feeding one engine, a heater that only draws from one of them, a jug you bring along just for a long passage — Maintenance Crew models it the way it really is, not a single tank per category.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M8.2 7.2L15.8 11M8.2 16.8L15.8 13"/></svg></span>
-              <span><strong>Map every tank to every system it feeds.</strong> A tank can supply more than one system, and a system can draw from more than one tank — set up the Plumbing board once and every reading knows where it belongs.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M8 3h8l1 4H7z"/><rect x="6" y="7" width="12" height="14" rx="2"/></svg></span>
-              <span><strong>Bring a jug along for the trip.</strong> Portable fuel and water containers get their own lifecycle: added aboard for a passage, drawn down or transferred into a fixed tank, then taken off again when you're back.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 21s6-5.5 6-10a6 6 0 0 0-12 0c0 4.5 6 10 6 10z"/><path d="M9 11h6M9 14h4"/></svg></span>
-              <span><strong>Top up any time — voyage or not.</strong> The same simple five-stop level estimate you already use for propane now covers fuel and water too, whether you're mid-passage or topping up at the dock.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 11l6-6 6 6"/></svg></span>
-              <span><strong>Pick the right tank without the guesswork.</strong> A tightened-up picker on iPhone makes choosing the right tank quick and clear, even with several aboard.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="feature-cluster">
-          <span class="section-heading">See where it's going</span>
-          <div class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24"><path d="M4 17l5-6 4 3 6-8"/><path d="M4 20h16"/></svg>
-            </div>
-            <h3>A timeline for everything your boat goes through.</h3>
-            <p>Trends draws one picture from parts, safety gear, fuel, and water — what a schedule already tells you, sitting right alongside what your crew is actually burning through — so you can see whether real life matches the plan.</p>
-          </div>
-          <ul class="feature-list">
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
-              <span><strong>Countdowns you don't have to calculate.</strong> Recurring service, registration, insurance, and safety-gear expiries laid out on one timeline, next to what's really been logged.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span>
-              <span><strong>Scheduled, ad hoc, or not yet recorded.</strong> Consumption splits into three honest buckets instead of one blurred number, so a trend never gets credit for demand a schedule already explains.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="5" cy="17" r="1.6"/><circle cx="10" cy="8" r="1.6"/><circle cx="15" cy="13" r="1.6"/><circle cx="20" cy="6" r="1.6"/><path d="M5 17L10 8l5 5 5-7"/></svg></span>
-              <span><strong>Every reading that built an estimate.</strong> See the observations behind a learned rate, in order — top-ups, check-ins, and the gaps in between — so a number is a story you can retrace, not just a guess.</span>
-            </li>
-            <li class="feature-list-item">
-              <span class="feature-list-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg></span>
-              <span><strong>Honest when there isn't enough history yet.</strong> A single reading gets called a first look, not a trend — Maintenance Crew only draws a line once there's enough behind it to earn one.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="showcase">
-      <div class="showcase-copy">
-        <span class="section-heading">Built for every screen</span>
-        <h2>At the helm or the chart table.</h2>
-        <p>On iPhone, Maintenance Crew is a quick check between jobs. On iPad and Mac it opens up into a full three-column workspace — sidebar, list, and detail side by side — so you can plan a season, review a system, and read the manual without losing your place. Every section opens to something worth looking at, not an empty pane, and picks up right where you left off next time. The same records, synced across every device you own — and, when you share a boat, with your crew.</p>
-      </div>
-      <div class="showcase-frame">
-        <img src="assets/screen-macos-myboat.png" alt="Maintenance Crew on Mac showing My Boat's three-column workspace: vessel systems in the sidebar and list, and the Main Engine detail pane with its parsed manual, maintenance list and Specs">
-      </div>
-    </section>
-
-    <section class="pricing">
-      <h2>Maintenance Crew Annual</h2>
-      <p class="pricing-lede">
-        One annual subscription covers iPhone, iPad, and Mac, with Family Sharing and iCloud Sync. See current pricing on the App Store.
-      </p>
-      <div class="pricing-cta">
-        <a class="badge-app-store" href="https://apps.apple.com/us/app/maintenance-crew/id6764087857">
-          <svg class="apple" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M17.564 13.097c-.026-2.692 2.196-3.985 2.296-4.047-1.252-1.831-3.198-2.082-3.886-2.108-1.654-.168-3.226.974-4.066.974-.838 0-2.13-.949-3.503-.922-1.802.026-3.466 1.05-4.396 2.667-1.876 3.252-.478 8.053 1.345 10.687.893 1.288 1.957 2.738 3.353 2.685 1.346-.054 1.854-.872 3.479-.872 1.626 0 2.083.872 3.507.846 1.45-.026 2.367-1.312 3.252-2.605 1.026-1.494 1.45-2.949 1.474-3.024-.032-.014-2.829-1.086-2.855-4.281zM14.94 5.06c.742-.9 1.243-2.151 1.106-3.4-1.07.045-2.367.715-3.135 1.612-.689.795-1.293 2.069-1.131 3.292 1.196.092 2.418-.604 3.16-1.504z"/>
-          </svg>
-          <span class="badge-label">
-            <small>Download on the</small>
-            <strong>App Store</strong>
-          </span>
-        </a>
-      </div>
-      <div class="terms-row">
-        <span>Auto-renewing subscription — cancel anytime in your Apple Account.</span>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
-      </div>
-    </section>
-
-    <footer class="site-footer">
-      <div>&copy; 2026 Maintenance Crew</div>
-      <div class="links">
-        <a href="about.html">About</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="disclaimer.html">Terms</a>
-        <a href="mailto:privacy@maintenancecrew.app">Contact</a>
-      </div>
-    </footer>
-
+<body class="home">
+<div id="top" class="night">
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/app-icon-1024.png" alt=""><span>Maintenance Crew</span></a>
+  <nav><a href="#new">What&rsquo;s new</a><a href="#features">Features</a><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav><a class="badge sm" href="https://apps.apple.com/us/app/maintenance-crew/id6764087857"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.564 13.097c-.026-2.692 2.196-3.985 2.296-4.047-1.252-1.831-3.198-2.082-3.886-2.108-1.654-.168-3.226.974-4.066.974-.838 0-2.13-.949-3.503-.922-1.802.026-3.466 1.05-4.396 2.667-1.876 3.252-.478 8.053 1.345 10.687.893 1.288 1.957 2.738 3.353 2.685 1.346-.054 1.854-.872 3.479-.872 1.626 0 2.083.872 3.507.846 1.45-.026 2.367-1.312 3.252-2.605 1.026-1.494 1.45-2.949 1.474-3.024-.032-.014-2.829-1.086-2.855-4.281zM14.94 5.06c.742-.9 1.243-2.151 1.106-3.4-1.07.045-2.367.715-3.135 1.612-.689.795-1.293 2.069-1.131 3.292 1.196.092 2.418-.604 3.16-1.504z"/></svg><span class="badge-label"><small>Download on the</small><strong>App Store</strong></span></a>
+</div></header>
+<section class="hero wrap">
+  <div class="hero-copy">
+    <span class="eyebrow">New in 1.9 &middot; iPhone, iPad &amp; Mac</span>
+    <h1>Your boat,<br>at a glance.</h1>
+    <p class="lede">Maintenance Crew keeps the service schedule, the spares and the manuals for your boat. Now what&rsquo;s due, what&rsquo;s short and the job you&rsquo;re on sit on your Lock Screen, Home Screen and Mac desktop.</p>
+    <div class="cta"><a class="badge" href="https://apps.apple.com/us/app/maintenance-crew/id6764087857"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.564 13.097c-.026-2.692 2.196-3.985 2.296-4.047-1.252-1.831-3.198-2.082-3.886-2.108-1.654-.168-3.226.974-4.066.974-.838 0-2.13-.949-3.503-.922-1.802.026-3.466 1.05-4.396 2.667-1.876 3.252-.478 8.053 1.345 10.687.893 1.288 1.957 2.738 3.353 2.685 1.346-.054 1.854-.872 3.479-.872 1.626 0 2.083.872 3.507.846 1.45-.026 2.367-1.312 3.252-2.605 1.026-1.494 1.45-2.949 1.474-3.024-.032-.014-2.829-1.086-2.855-4.281zM14.94 5.06c.742-.9 1.243-2.151 1.106-3.4-1.07.045-2.367.715-3.135 1.612-.689.795-1.293 2.069-1.131 3.292 1.196.092 2.418-.604 3.16-1.504z"/></svg><span class="badge-label"><small>Download on the</small><strong>App Store</strong></span></a><a class="ghost" href="#tour">Take a look inside</a></div>
+    <p class="trust"><strong>Your records stay on your device.</strong> No account, no tracking &mdash; and we never sell your data.</p>
   </div>
+  <div class="hero-art cycling"><div class="behind b-phone phone"><img src="assets/iphone-01-myboat.jpg" alt="My Boat for Sea Lavender: registration, insurance, what&rsquo;s due and every system"></div><div class="behind b-ipad ipad" aria-hidden=true><img src="assets/ipad-01-myboat.jpg" alt=""></div><div class="behind b-mac mac" aria-hidden=true><img src="assets/mac-01-myboat.jpg" alt=""></div><div class="front"><div class="lock " role="img" aria-label="An iPhone Lock Screen with Maintenance Crew widgets and a work-session Live Activity"><div class="lock-island"></div><div class="lock-date">Saturday 16 May</div><div class="lock-time">9:41</div><div class="lock-widgets"><div class="lk-circ" aria-label="Readiness 86 percent"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="trk"/><circle cx="18" cy="18" r="15" class="val" stroke-dasharray="81 94.2"/></svg><span>86%</span></div><div class="lk-rect"><b>1 overdue &middot; 2 due soon</b><span>Next: Change engine oil</span></div></div><div class="lock-spacer"></div><figure class="la" aria-label="Work session Live Activity"><div class="la-top"><svg class="wg-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h18l-3 5H6z"/><path d="M11 15V3l7 10h-7"/></svg><span>Holding tank refit</span><time>0:42:10</time></div><span class="la-step">Step 4 of 10</span><strong class="la-head">Run hoses</strong><div class="wg-bar"><i style="width:30%"></i></div><div class="la-cols"><div><small>Then</small><span>Fit the tank vent</span></div><div><small>Also to buy</small><span class="t-buy">4 hose clamps</span></div></div><span class="la-btn">Done for today</span></figure></div></div></div>
+</section>
+</div>
 
+<section id="new" class="new"><div class="wrap">
+  <div class="sec-head"><span class="kicker">Widgets</span><h2>Four glances. One boat.</h2><p>Pick a boat once; each widget opens straight to the task, project, Shopping List or Readiness it shows.</p></div>
+  <div class="gallery"><div class="homescreen"><figure class="wg wg-m" aria-label="Maintenance widget, medium"><div class="wg-head"><svg class="wg-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h18l-3 5H6z"/><path d="M11 15V3l7 10h-7"/></svg><span>Sea Lavender</span></div><div class="wg-split"><div class="wg-counts"><span><b class="t-over">1</b> overdue</span><span><b class="t-soon">2</b> due soon</span><span><b>3</b> to reorder</span></div><ul class="wg-rows"><li><span class="dot t-over"></span><span class="wg-row-name">Change engine oil</span><span class="wg-row-cap t-over">3 days overdue</span></li><li><span class="dot t-soon"></span><span class="wg-row-name">Replace raw-water impeller</span><span class="wg-row-cap t-soon">in 5 days</span></li><li><span class="dot t-up"></span><span class="wg-row-name">Inspect shaft zinc</span><span class="wg-row-cap t-up">in 12 days</span></li></ul></div></figure><figure class="wg wg-s" aria-label="Restock widget, small"><div class="wg-head"><svg class="wg-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h18l-3 5H6z"/><path d="M11 15V3l7 10h-7"/></svg><span>Sea Lavender</span></div><div class="wg-body"><span class="wg-label">To reorder</span><strong class="wg-big">3</strong><span class="wg-cap">Oil filter, impeller, fuel filter</span></div></figure><figure class="wg wg-s" aria-label="To buy widget, small"><div class="wg-head"><svg class="wg-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h18l-3 5H6z"/><path d="M11 15V3l7 10h-7"/></svg><span>Sea Lavender</span></div><div class="wg-body"><span class="wg-label">To buy</span><strong class="wg-big">5</strong><span class="wg-cap">2 parts short &middot; 3 wishes</span></div></figure><figure class="wg wg-m" aria-label="Project widget, medium"><div class="wg-head"><svg class="wg-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h18l-3 5H6z"/><path d="M11 15V3l7 10h-7"/></svg><span>Sea Lavender</span><span class="wg-sub">Holding tank refit</span></div><div class="wg-body"><span class="wg-label">Step 4 of 10</span><div class="wg-bar"><i style="width:30%"></i></div><strong class="wg-title">Next: Run hoses</strong><span class="wg-cap">Then: Buy 4 hose clamps &middot; To buy</span></div></figure></div><ul class="gcaps">
+<li><strong>Maintenance</strong> The default. No setup: overdue, due soon, to reorder.</li>
+<li><strong>Restock</strong> The spares running low, before your next haul.</li>
+<li><strong>To buy</strong> Parts you&rsquo;re short and the wishes on your list.</li>
+<li><strong>Project</strong> Step 4 of 10, and the next thing to do.</li>
+</ul></div>
+  <h3 class="also">Also new in 1.9</h3>
+  <ul class="others">
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><div><h3>A job in progress, on the Lock Screen.</h3><p>Start a job and a Live Activity keeps its clock and next step on the Lock Screen and in the Dynamic Island, and in the menu bar on Mac. <em>Done for today</em> ends the session and leaves the job open.</p></div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2M4 12h2M4 18h2"/><path d="M9 6h11M9 12h11M9 18h7"/></svg><div><h3>Projects, one step at a time.</h3><p>Give a Boat Project an ordered list of steps and link a step to the part or wish it needs. The widget keeps count: Step&nbsp;4 of 10 &middot; Next: Run hoses.</p></div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg><div><h3>Apple Intelligence, no key needed.</h3><p>Subscribers without an API key get import identification, Guess factory equipment and Sort with AI on Apple&rsquo;s Private Cloud Compute. Parsing a whole manual still uses your own key.</p></div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11"/><path d="M14 10.5V6a1.5 1.5 0 0 1 3 0v7c0 4.4-2.6 8-7 8-2.6 0-4-1.2-5.6-3.6L3 14.5a1.5 1.5 0 0 1 2.4-1.8L8 15"/></svg><div><h3>Touch on Mac.</h3><p>Actions that used to hide behind a right-click now have a button you can see, targets are bigger, and press-and-hold selects a range of manual pages.</p></div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg><div><h3>Drag it where it goes.</h3><p>On iPad and Mac, drag a part onto another stow location. Put Systems Aboard in your own order on every device, and it syncs.</p></div></li>
+</ul>
+  <p class="note">Some 1.9 features need iOS&nbsp;27, iPadOS&nbsp;27 or macOS&nbsp;27. Apple Intelligence needs a supported device and counts toward your daily limit.</p>
+</div></section>
+
+<section id="tour" class="night tour"><div class="wrap">
+  <div class="sec-head"><span class="kicker">Inside the app</span><h2>Take a look inside.</h2><p>Sea Lavender, a Wrenfield 40, is the demo boat that ships with the app. Load it from Settings and try everything before you add your own.</p></div>
+</div>
+  <ul class="tour-row" tabindex="0" aria-label="Nine screens from the app, scroll sideways">
+<li><div class="phone"><img src="assets/iphone-01-myboat.jpg" alt="Your whole boat, at a glance"></div><strong>Your whole boat, at a glance</strong><span>Systems, papers and what&rsquo;s due on one screen</span></li>
+<li><div class="phone"><img src="assets/iphone-02-readiness.jpg" alt="Ready to cast off?"></div><strong>Ready to cast off?</strong><span>Flares, safety gear and provisions, checked</span></li>
+<li><div class="phone"><img src="assets/screen-manual-iphone.png" alt="Turn your manual into a schedule"></div><strong>Turn your manual into a schedule</strong><span>Every interval links back to the page it came from</span></li>
+<li><div class="phone"><img src="assets/iphone-05-shipstore.jpg" alt="Know what&rsquo;s aboard, and where"></div><strong>Know what&rsquo;s aboard, and where</strong><span>Every spare, by locker</span></li>
+<li><div class="phone"><img src="assets/iphone-06-schedule-detail.jpg" alt="Log the work as you go"></div><strong>Log the work as you go</strong><span>Notes, location and parts for each job</span></li>
+<li><div class="phone"><img src="assets/iphone-07-work-chart.jpg" alt="Your maintenance log, on the chart"></div><strong>Your maintenance log, on the chart</strong><span>See where every job got done</span></li>
+<li><div class="phone"><img src="assets/iphone-08-milestones.jpg" alt="Plan the big trip"></div><strong>Plan the big trip</strong><span>Jobs and gear lined up for the passage</span></li>
+<li><div class="phone"><img src="assets/iphone-09-galley.jpg" alt="Never run out of coffee"></div><strong>Never run out of coffee</strong><span>Counts that estimate what&rsquo;s left</span></li>
+<li><div class="phone"><img src="assets/screen-knowledge-iphone.png" alt="The numbers you keep looking up"></div><strong>The numbers you keep looking up</strong><span>Draft, oil capacity, prop size &mdash; with their source</span></li>
+</ul>
+</section>
+
+<section id="screens" class="screens"><div class="wrap">
+  <div class="sec-head"><span class="kicker">Built for every screen</span><h2>At the helm or the chart table.</h2><p>On iPhone, Maintenance Crew is a quick check between jobs. On iPad and Mac it opens into a three-column workspace &mdash; sidebar, list and detail side by side &mdash; so you can plan a season and read the manual without losing your place. New in 1.9, the Mac app is ready for touch, too.</p></div>
+  <div class="trio">
+    <div class="t-mac mac"><img src="assets/mac-03-manual.jpg" alt="On Mac, the Change engine oil schedule docked beside its page of the engine manual"></div>
+    <div class="t-ipad ipad"><img src="assets/ipad-05-shipstore.jpg" alt="Ship&rsquo;s Store on iPad: the Engine Room locker and its spares"></div>
+    <div class="t-phone"><div class="phone"><video id="hero-video" muted loop playsinline preload="metadata" poster="assets/hero-iphone-poster.png" aria-label="Opening the Change engine oil schedule, then the page of the engine manual it came from"><source src="assets/hero-iphone.webm" type="video/webm"><source src="assets/hero-iphone.mp4" type="video/mp4"></video></div></div>
+  </div>
+  <ul class="touch">
+    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11"/><path d="M14 10.5V6a1.5 1.5 0 0 1 3 0v7c0 4.4-2.6 8-7 8-2.6 0-4-1.2-5.6-3.6L3 14.5a1.5 1.5 0 0 1 2.4-1.8L8 15"/></svg><span><strong>Touch on Mac.</strong> Right-click-only actions now have visible buttons.</span></li>
+    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg><span><strong>Drag between stow locations</strong> on iPad and Mac.</span></li>
+    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><span><strong>The job you&rsquo;re on</strong> in the Mac menu bar.</span></li>
+  </ul>
+</div></section>
+
+<section id="features" class="features"><div class="wrap">
+  <div class="sec-head"><span class="kicker">What you can do</span><h2>A calm, organized place for everything your boat needs.</h2></div>
+  <div class="cards">
+<article class="card" id="stay-ahead"><div class="card-shot"><div class="phone"><img src="assets/iphone-04-dashboard.jpg" alt="Plan ahead. Stay ahead."></div></div><div class="card-body"><span class="kicker">Stay ahead of the work</span><h3>Plan ahead. Stay ahead.</h3><p>Set up oil changes, impeller swaps, zinc rotations and any other recurring service. The dashboard shows what&rsquo;s overdue, what&rsquo;s in progress and what&rsquo;s coming up, while everyday daily basics stay calm and out of the way.</p><ul><li><strong>See it coming on a calendar.</strong> A month and week view shows what&rsquo;s due, with export to Apple Calendar or Google Calendar.</li><li><strong>Log a whole day at once.</strong> Tick off a session of finished jobs in one pass, parts and hours included.</li><li><strong>Safety gear, never buried.</strong> PFDs, flares, extinguishers, EPIRBs and batteries get expiry reminders, interleaved with maintenance by due date.</li></ul><details class="more"><summary>More <span>(8)</span></summary><ul><li><strong>Know you&rsquo;re ready to leave the dock.</strong> Safety gear, provisions and overdue service roll up into one departure-readiness score.</li><li><strong>Never miss a renewal.</strong> Registration and insurance dates surface in your due list and departure check.</li><li><strong>Follow up on any job.</strong> &ldquo;Rebed this cleat in 10 years&rdquo; is one tap from any Ship&rsquo;s Log entry.</li><li><strong>Every haul-out.</strong> Jobs that wait for the boat to come out gather on a Haul-out List when it does.</li><li><strong>Buy ahead.</strong> Give a service kit a lead time and it lands on Buy now before the service is due.</li><li><strong>Leave yourself a note.</strong> Progress on an unfinished job waits exactly as you left it.</li><li><strong>Laid up, not forgotten.</strong> Quiet the systems you&rsquo;ve winterized; safety gear and expiries never go quiet, and a Launch List shows what came due while you were away.</li><li><strong>Map your maintenance.</strong> Completed jobs can carry a location and plot on a chart.</li></ul></details></div></article>
+<article class="card" id="knowledge-ask"><div class="card-shot"><div class="phone"><img src="assets/screen-knowledge-iphone.png" alt="Know your boat. Ask about it."></div></div><div class="card-body"><span class="kicker">Vessel knowledge</span><h3>Know your boat. Ask about it.</h3><p>Draft, oil capacity, the impeller part number, prop size &mdash; keep them on one page for the boat and on each system. Gaps show as prompts, never a score.</p><ul><li><strong>Found in your records.</strong> Maintenance Crew reads your logs, notes, parts and manuals, or a photo of a data plate, and suggests facts. Nothing becomes a fact until you keep it.</li><li><strong>&ldquo;What&rsquo;s the prop shaft diameter?&rdquo;</strong> Ask Siri and it answers from your boat&rsquo;s own records, with a &ldquo;How I know&rdquo; line &mdash; or says Not recorded.</li><li><strong>Private when it should be.</strong> A hull ID or gate code marked Private stays out of search, the Share sheet and Siri answers.</li></ul><details class="more"><summary>More <span>(4)</span></summary><ul><li><strong>Every fact shows where it came from.</strong> A manual page, a log entry, a photo &mdash; and old values stay as dated history.</li><li><strong>Tell Siri, too.</strong> &ldquo;Tell Maintenance Crew the chain length is 60 metres&rdquo; saves a fact after you confirm it.</li><li><strong>Ask in the app.</strong> On devices with Apple Intelligence, Ask Maintenance Crew answers right in the app.</li><li><strong>Specs in Spotlight.</strong> Search your boat&rsquo;s specs from the Home Screen; private facts never show up there.</li></ul></details></div></article>
+<article class="card" id="onboarding-import"><div class="card-shot"><div class="phone"><img src="assets/screen-manual-iphone.png" alt="Start from the manual, the spreadsheet, the survey."></div></div><div class="card-body"><span class="kicker">Bring what you already know</span><h3>Start from the manual, the spreadsheet, the survey.</h3><p>Drop in an owner&rsquo;s manual and the schedule, intervals and parts list come out the other side, with the page reference sitting on the task. Bring a spreadsheet or a marine survey, and nothing is saved until you tap Import.</p><ul><li><strong>Schedules from PDFs.</strong> A library that knows each manual &mdash; Service, Owner&rsquo;s, Install, Datasheet &mdash; with fuse ratings, lubricants, limits and torque pulled out.</li><li><strong>The spreadsheet you already keep.</strong> A step-by-step wizard turns Excel or CSV tabs into systems, parts, specs, schedules and history, and re-imports show only what changed.</li><li><strong>Your key, or Apple Intelligence.</strong> Use your own API key, or as a subscriber with no key, let Apple Intelligence identify imports and sort a tab. Identifiers are masked on your device first.</li></ul><details class="more"><summary>More <span>(4)</span></summary><ul><li><strong>Import a marine survey.</strong> Read on your device, with no AI step; findings become Boat Projects, jobs already done, or skips.</li><li><strong>The systems boats like yours carry.</strong> Pick hull, engine, length and use, and Systems Aboard lists what boats like yours usually have.</li><li><strong>Send only the pages that matter.</strong> With your own key, the app suggests which pages to parse and shows the estimated cost first.</li><li><strong>Walk the Boat.</strong> Go area by area; a photo of a nameplate or breaker panel adds hints.</li></ul></details></div></article>
+<article class="card" id="stores"><div class="card-shot"><div class="phone"><img src="assets/iphone-05-shipstore.jpg" alt="What&rsquo;s aboard, and what you&rsquo;ll need."></div></div><div class="card-body"><span class="kicker">Parts, provisions & passages</span><h3>What&rsquo;s aboard, and what you&rsquo;ll need.</h3><p>Catalog spares by name, part number, supplier and stow location. Ship&rsquo;s Store learns how fast you burn through each part and flags what to reorder before your next haul. Plan a passage, then let Passage Companion watch the galley and the tanks.</p><ul><li><strong>Plan a passage, start to finish.</strong> The Trip Planner forecasts every consumable against what&rsquo;s aboard; Passage Companion stays quiet until something&rsquo;s genuinely short.</li><li><strong>Every tank, mapped.</strong> Two tanks feeding one engine, a jug for a long passage &mdash; Maintenance Crew models the plumbing the way it really is.</li><li><strong>Wishlist and milestones.</strong> Rank the big-ticket buys by how much you want them, and count down to the launch or the boat show by jobs done and things bought.</li></ul><details class="more"><summary>More <span>(4)</span></summary><ul><li><strong>Scan a part from its packaging.</strong> On-device recognition fills in the manufacturer, name and part number.</li><li><strong>Stock the galley.</strong> Food, water, fuel and supplies against a par level, or a simple Good, Low or Out.</li><li><strong>Trends.</strong> One timeline from parts, safety gear, fuel and water &mdash; and honest when there isn&rsquo;t enough history yet.</li><li><strong>Right on the shopping list.</strong> Wishes sit beside the parts you&rsquo;re short, so one trip to the chandlery covers both.</li></ul></details></div></article>
+</div>
+</div></section>
+
+<section id="stories" class="stories"><div class="wrap">
+  <div class="sec-head"><span class="kicker">Sound familiar?</span><h2>However you use a boat, there&rsquo;s a way this fits.</h2></div>
+  <ul class="story-row" tabindex="0" aria-label="Six stories, scroll sideways">
+<li><span class="tag">THE PROJECT</span><h3>One job, a dozen small steps.</h3><p>Boat Projects holds a repair or upgrade across every session you give it. The note you leave mid-job is right where you left it next time, and the parts a task needs are attached before you can forget which one it was.</p></li>
+<li><span class="tag">THE PARTNER</span><h3>Two owners, one logbook.</h3><p>Invite a crewmate to your boat and every entry they log &mdash; the part they ordered, the fix they found &mdash; lands in your own Ship&rsquo;s Log, attributed to them, with a quiet nudge the moment something changes.</p></li>
+<li><span class="tag">THE MANUAL</span><h3>What the manufacturer says, one tap away.</h3><p>Drop in an owner&rsquo;s manual and the schedule, intervals, and parts list come out the other side &mdash; with the page reference sitting right on the task, so you can jump straight to the paragraph that explains it.</p></li>
+<li><span class="tag">SEASON START</span><h3>Everything checked before you shove off.</h3><p>Safety gear, registration, insurance, and anything overdue roll up into one departure-readiness read, and the calendar lays out what&rsquo;s due this month &mdash; before you&rsquo;ve even pulled the cover off.</p></li>
+<li><span class="tag">LAY-UP</span><h3>Put her away right, remember it next spring.</h3><p>Log the winterizing jobs as you go and note where you stopped. Next season&rsquo;s dashboard picks up exactly where lay-up left off &mdash; nothing relies on memory from six months ago.</p></li>
+<li><span class="tag">THE PASSAGE</span><h3>A weekend, a season, or the whole coast.</h3><p>Tell the Trip Planner your crew and your days out, and it turns that into a shopping list before you leave the dock. Head out, and Passage Companion tracks it against what&rsquo;s actually aboard &mdash; quiet until something&rsquo;s genuinely running short.</p></li>
+</ul>
+</div></section>
+
+<section id="privacy" class="privacy"><div class="wrap">
+  <div class="seal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+  <div><span class="kicker">Yours alone</span><h2>Stays on your boat, not our servers.</h2><p>Your records live on your device &mdash; no account to make and nothing of yours on a server we run. No tracking, no analytics. Turn on iCloud Sync and everything stays current across your own Apple devices, and with the crewmates you invite.</p><ul>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg><div><strong>Two owners, one logbook.</strong> Invite a crewmate &mdash; private and invite-only, never a public link. Their entries land in your Ship&rsquo;s Log, attributed to them.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.1 4.5 4.5 0 0 0 7 18z"/><path d="M3 3l18 18"/></svg><div><strong>Works offline.</strong> Records and parsed manuals are always there with no signal; only parsing a new manual needs a connection.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h18l-2.5 5H5.5z"/><path d="M12 13V4l5 7h-5"/></svg><div><strong>The dinghy belongs to the boat.</strong> A tender sits under its boat with its own systems, jobs and history, and shows in Readiness.</div></li>
+</ul>
+  <a href="privacy.html">Read the privacy policy &rarr;</a></div>
+</div></section>
+
+<div id="pricing" class="night">
+<section class="pricing wrap">
+  <h2>Maintenance Crew Annual</h2><p>One annual subscription covers iPhone, iPad and Mac, with Family Sharing and iCloud Sync. See current pricing on the App Store.</p><a class="badge" href="https://apps.apple.com/us/app/maintenance-crew/id6764087857"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.564 13.097c-.026-2.692 2.196-3.985 2.296-4.047-1.252-1.831-3.198-2.082-3.886-2.108-1.654-.168-3.226.974-4.066.974-.838 0-2.13-.949-3.503-.922-1.802.026-3.466 1.05-4.396 2.667-1.876 3.252-.478 8.053 1.345 10.687.893 1.288 1.957 2.738 3.353 2.685 1.346-.054 1.854-.872 3.479-.872 1.626 0 2.083.872 3.507.846 1.45-.026 2.367-1.312 3.252-2.605 1.026-1.494 1.45-2.949 1.474-3.024-.032-.014-2.829-1.086-2.855-4.281zM14.94 5.06c.742-.9 1.243-2.151 1.106-3.4-1.07.045-2.367.715-3.135 1.612-.689.795-1.293 2.069-1.131 3.292 1.196.092 2.418-.604 3.16-1.504z"/></svg><span class="badge-label"><small>Download on the</small><strong>App Store</strong></span></a>
+  <p class="terms">Auto-renewing subscription &mdash; cancel anytime in your Apple Account. <a href="privacy.html">Privacy Policy</a> &middot; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
+</section>
+<footer class="foot"><div class="wrap"><span>&copy; 2026 Maintenance Crew &middot; Built in Seattle</span><nav><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Terms</a><a href="mailto:privacy@maintenancecrew.app">Contact</a></nav></div></footer>
+</div>
+<script>
+  // #1280: play the hero video only when no reduced-motion preference is set,
+  // and go back to the poster if the preference turns on.
+  (function () {
+    var video = document.getElementById('hero-video');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function apply() {
+      if (reduce.matches) { video.pause(); video.load(); }
+      else { video.play().catch(function () {}); }
+    }
+    apply();
+    reduce.addEventListener('change', apply);
+  })();
+</script>
 </body>
 </html>

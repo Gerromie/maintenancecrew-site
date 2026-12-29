@@ -1,21 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support &mdash; Maintenance Crew</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support &mdash; Maintenance Crew</title>
+<meta name="description" content="Support &mdash; Maintenance Crew">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="container">
-    <header>
-      <a href="index.html">&larr; Maintenance Crew</a>
-    </header>
-
-    <h1>Support</h1>
-    <p class="meta">Maintenance Crew for iOS and macOS</p>
-
-    <h2>Get help</h2>
+<body class="sub">
+<div class="night page-night" id="page">
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/app-icon-1024.png" alt=""><span>Maintenance Crew</span></a>
+  <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="support.html" aria-current=page>Support</a><a href="privacy.html">Privacy</a></nav><a class="badge sm" href="https://apps.apple.com/us/app/maintenance-crew/id6764087857"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.564 13.097c-.026-2.692 2.196-3.985 2.296-4.047-1.252-1.831-3.198-2.082-3.886-2.108-1.654-.168-3.226.974-4.066.974-.838 0-2.13-.949-3.503-.922-1.802.026-3.466 1.05-4.396 2.667-1.876 3.252-.478 8.053 1.345 10.687.893 1.288 1.957 2.738 3.353 2.685 1.346-.054 1.854-.872 3.479-.872 1.626 0 2.083.872 3.507.846 1.45-.026 2.367-1.312 3.252-2.605 1.026-1.494 1.45-2.949 1.474-3.024-.032-.014-2.829-1.086-2.855-4.281zM14.94 5.06c.742-.9 1.243-2.151 1.106-3.4-1.07.045-2.367.715-3.135 1.612-.689.795-1.293 2.069-1.131 3.292 1.196.092 2.418-.604 3.16-1.504z"/></svg><span class="badge-label"><small>Download on the</small><strong>App Store</strong></span></a>
+</div></header>
+<main id="doc" class="doc doc-night wrap-narrow"><span class="kicker">Support</span>
+<h1>Support</h1>
+<p class="meta">Maintenance Crew for iOS and macOS</p>
+<!-- page-body: edit the text between these markers, then run python3 scripts/website/build.py -->
+<h2>Get help</h2>
     <p>Email <a href="mailto:privacy@maintenancecrew.app">privacy@maintenancecrew.app</a> with your question or feedback. Include the app version (Settings &rarr; About) and, if relevant, a brief description of what you were doing when the issue occurred.</p>
 
     <hr>
@@ -33,6 +35,7 @@
     <h2>How does the AI Assistant for PDF parsing work?</h2>
     <p>The AI Assistant feature helps you extract maintenance schedules and part numbers from PDF engine manuals. The app generates a structured prompt based on your PDF. You copy that prompt and paste it into any AI chat tool you already use, then paste the response back into the app to import the results. Used this way, the app itself never contacts an AI service &mdash; and you don&rsquo;t need any AI account or key.</p>
     <p>If you prefer, you can add your own AI provider API key under <strong>Settings &rarr; API Key</strong>. With a key configured, the app parses a PDF automatically by sending it to the AI provider with your key, skipping the copy-paste. A saved key also lets the app identify each manual you import, guess factory equipment if you turn that on, and sort a spreadsheet tab if you choose <em>Sort with AI</em>; each sends only the content described in the <a href="privacy.html">privacy policy</a>. Your key is stored only in your device&rsquo;s Keychain, and only you are billed for its use. Either way, you review every proposed schedule before anything is saved.</p>
+    <p><strong>No key? Subscribers get Apple Intelligence.</strong> With a subscription and no key saved, the app identifies the manuals you import, guesses factory equipment and runs <em>Sort with AI</em> through Apple Intelligence on Private Cloud Compute instead, with no key or AI account needed. These requests count toward your daily Apple Intelligence limit; when it&rsquo;s reached, the feature tells you and stops until the limit resets. Parsing a whole manual still needs your own key. <strong>Settings &rarr; AI</strong> explains both paths and lets you turn off identifying imports to save your limit.</p>
     <p>Either path needs a connection at the moment you parse: the copy-paste flow needs the AI chat tool you paste into to be online, and automatic parsing needs to reach the AI provider. Everything after a successful parse &mdash; reviewing schedules, linking parts, re-opening the manual &mdash; works offline, so import your manuals before heading somewhere without coverage.</p>
     <p>If the import produces incomplete results, try these steps:</p>
     <ul>
@@ -92,10 +95,9 @@
 
     <h2>Where do I find galley, provisioning, and the work chart?</h2>
     <p><strong>Galley &amp; Consumables</strong> tracks food, water, fuel, and supplies separately from spare parts &mdash; reach it from the Galley section in My Boat, or a card on the Dashboard. The <strong>Trip Planner</strong> forecasts what to buy for a passage from your crew, days, and distance, and once you're underway, <strong>Passage Companion</strong> tracks how those same provisions are actually holding up until you're back. And the <strong>Ship&rsquo;s Log</strong> can plot every job on a chart wherever you recorded a location. On iPad and Mac, galley, provisioning, safety, and registration all gather on a <strong>Readiness</strong> home with a departure-readiness score.</p>
-
-    <footer>
-      <p><a href="index.html">Maintenance Crew</a> &mdash; <a href="about.html">About</a> &mdash; <a href="privacy.html">Privacy Policy</a></p>
-    </footer>
-  </div>
+<!-- /page-body -->
+</main>
+<footer class="foot"><div class="wrap"><span>&copy; 2026 Maintenance Crew &middot; Built in Seattle</span><nav><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Terms</a><a href="mailto:privacy@maintenancecrew.app">Contact</a></nav></div></footer>
+</div>
 </body>
 </html>
