@@ -1,28 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy &mdash; Maintenance Crew</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy &mdash; Maintenance Crew</title>
+<meta name="description" content="How Maintenance Crew handles your data.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="container">
-    <header>
-      <a href="index.html">&larr; Maintenance Crew</a>
-    </header>
+<body class="sub formal-page">
+<div class="night nav-only"><header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/app-icon-1024.png" alt=""><span>Maintenance Crew</span></a>
+  <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html" aria-current=page>Privacy</a></nav><a class="badge sm" href="https://apps.apple.com/us/app/maintenance-crew/id6764087857"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.564 13.097c-.026-2.692 2.196-3.985 2.296-4.047-1.252-1.831-3.198-2.082-3.886-2.108-1.654-.168-3.226.974-4.066.974-.838 0-2.13-.949-3.503-.922-1.802.026-3.466 1.05-4.396 2.667-1.876 3.252-.478 8.053 1.345 10.687.893 1.288 1.957 2.738 3.353 2.685 1.346-.054 1.854-.872 3.479-.872 1.626 0 2.083.872 3.507.846 1.45-.026 2.367-1.312 3.252-2.605 1.026-1.494 1.45-2.949 1.474-3.024-.032-.014-2.829-1.086-2.855-4.281zM14.94 5.06c.742-.9 1.243-2.151 1.106-3.4-1.07.045-2.367.715-3.135 1.612-.689.795-1.293 2.069-1.131 3.292 1.196.092 2.418-.604 3.16-1.504z"/></svg><span class="badge-label"><small>Download on the</small><strong>App Store</strong></span></a>
+</div></header></div>
+<div id="page" class="formal">
+<div class="formal-head"><div class="wrap-formal">
+  <span class="kicker">Maintenance Crew &middot; Legal</span>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated: December 2026</p>
+  <dl><div><dt>Applies to</dt><dd>Maintenance Crew for iPhone, iPad and Mac</dd></div>
+  <div><dt>Contact</dt><dd><a href="mailto:privacy@maintenancecrew.app">privacy@maintenancecrew.app</a></dd></div></dl>
+</div></div>
+<div class="wrap-formal formal-grid">
+  <nav class="toc" aria-label="Sections"><span>Contents</span><ol><li><a href="#what-data-the-app-stores">What data the app stores</a></li><li><a href="#optional-icloud-sync">Optional iCloud sync</a></li><li><a href="#sharing-a-boat-with-a-crewmate">Sharing a boat with a crewmate</a></li><li><a href="#location-data">Location data</a></li><li><a href="#ai-features">AI features</a></li><li><a href="#camera">Camera</a></li><li><a href="#reading-text-from-your-records-and-photos">Reading text from your records and photos</a></li><li><a href="#importing-a-marine-survey">Importing a marine survey</a></li><li><a href="#systems-aboard-photos">Systems Aboard photos</a></li><li><a href="#private-facts">Private facts</a></li><li><a href="#ask-and-apple-intelligence">Ask and Apple Intelligence</a></li><li><a href="#siri-and-shortcuts">Siri and Shortcuts</a></li><li><a href="#spotlight">Spotlight</a></li><li><a href="#notifications">Notifications</a></li><li><a href="#calendar">Calendar</a></li><li><a href="#app-configuration">App configuration</a></li><li><a href="#subscription">Subscription</a></li><li><a href="#no-analytics-or-advertising">No analytics or advertising</a></li><li><a href="#summary-of-data-flows">Summary of data flows</a></li><li><a href="#contact">Contact</a></li></ol></nav>
+  <main id="doc" class="doc doc-formal">
+<!-- page-body: edit the text between these markers, then run python3 scripts/website/build.py -->
+<p>Maintenance Crew is designed around a simple principle: your boat's data belongs to you. This policy describes precisely what data the app uses and what leaves your device.</p>
 
-    <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: November 2026</p>
-
-    <p>Maintenance Crew is designed around a simple principle: your boat's data belongs to you. This policy describes precisely what data the app uses and what leaves your device.</p>
-
-    <h2>What data the app stores</h2>
+    <h2 id="what-data-the-app-stores">What data the app stores</h2>
     <p>All app data &mdash; maintenance schedules, service logs, parts inventory, vessel information, and PDF bookmarks &mdash; is stored in a local SQLite database on your device inside the app's sandboxed Application Support directory. This data is never transmitted to any server operated by Maintenance Crew.</p>
 
     <p><strong>iCloud Backup.</strong> If you have iCloud Backup enabled on your device, Apple may include the app's data directory in your encrypted iCloud Backup as part of standard iOS and macOS backup behavior. This backup is controlled entirely by Apple and your own iCloud settings; Maintenance Crew does not initiate or control it. See <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a> for details on how Apple handles backup data.</p>
 
-    <h2>Optional iCloud sync</h2>
+    <h2 id="optional-icloud-sync">Optional iCloud sync</h2>
     <p>Maintenance Crew includes an optional iCloud sync feature. When enabled, the app stores a copy of your data &mdash; including any photos you attach to vessels, parts, and schedules &mdash; in your personal iCloud private database using Apple's CloudKit infrastructure (container <code>iCloud.app.maintenancecrew</code>). Your data in iCloud is stored in your own Apple account and is accessible only to you &mdash; Maintenance Crew does not have access to your iCloud database.</p>
 
     <p><strong>End-to-end encrypted fact values.</strong> The values of the facts you keep about your boat on the Knowledge page (the value itself, and any quantity and unit) are stored in iCloud end-to-end encrypted, using CloudKit's encrypted fields. Only your devices, and the devices of crewmates you share that boat with, can decrypt them. A fact's name, category and the quote from the record it came from are stored in iCloud the same way as the rest of your data, not end-to-end encrypted.</p>
@@ -31,74 +40,93 @@
 
     <p>iCloud sync is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>. You can disable it at any time in Settings &rarr; iCloud.</p>
 
-    <h2>Sharing a boat with a crewmate</h2>
+    <h2 id="sharing-a-boat-with-a-crewmate">Sharing a boat with a crewmate</h2>
     <p>Maintenance Crew lets you share one specific boat with another person you invite &mdash; a "crewmate." Sharing is private and invite-only; there is no public link. It uses Apple's CloudKit sharing, so the shared boat's data is transmitted, through your and the crewmate's own iCloud accounts, to the people you invite. This is the one case in which your data reaches another person's device, and it happens only for a boat you deliberately share and only after the invitee accepts.</p>
 
     <p>Everything attached to the shared boat travels with it &mdash; systems, parts, schedules, logs, manuals, the facts on its Knowledge page (including Private ones), Ship's Log photos, and any other synced photos, including a registration or insurance document photo. Maintenance Crew operates no server in this process; it is handled by Apple's CloudKit sharing and governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>. If you remove a crewmate (or one leaves), their copy becomes read-only and stops receiving updates; nothing already on their device is deleted.</p>
 
-    <h2>Location data</h2>
+    <h2 id="location-data">Location data</h2>
     <p>Maintenance Crew requests access to your device's location only when you use the Ship's Log feature to record where a log entry was made. Location access requires your explicit permission; the app requests <em>When In Use</em> authorization only.</p>
 
     <p>Your GPS coordinates are stored locally in your log entry and are never transmitted to any server operated by Maintenance Crew.</p>
 
     <p><strong>Reverse geocoding (place names).</strong> When the app resolves a human-readable place name from your coordinates &mdash; for example, "Anacortes, WA" &mdash; it uses Apple's MapKit reverse-geocoding service (<code>MKReverseGeocodingRequest</code>). This sends your coordinates to Apple's servers to look up the place name. This network call is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>. If you do not want your coordinates sent to Apple for this purpose, you can decline location access when the app requests it.</p>
 
-    <h2>AI parsing for PDF manuals</h2>
-    <p>Maintenance Crew includes an optional feature that parses maintenance schedules and part numbers from PDF engine manuals. There are two ways to use it, and both are optional:</p>
+    <h2 id="ai-features">AI features</h2>
+    <p>Maintenance Crew includes optional features that use an AI service to read PDF engine manuals, identify what you import, and sort a spreadsheet. There are two ways to parse a manual, and both are optional:</p>
 
     <p><strong>AI Assistant (paste flow).</strong> By default, the app generates a structured prompt that you copy and paste into any AI chat tool you already use, then paste the response back to import the results. Used this way, <strong>the app does not send your PDF content anywhere</strong> &mdash; no data is transmitted by Maintenance Crew, and no AI account or key is required.</p>
 
-    <p><strong>Automatic parsing with your own key.</strong> If you choose to add your own AI provider API key in Settings, the app can parse a manual automatically by sending that PDF directly to the AI provider using your key. This is the one case in which the app itself transmits your manual content to an outside service. Your key is stored only in your device's Keychain; the request is billed to your own account; and the developer neither receives your key nor has any access to the content or the response. What the provider does with the content is governed by that provider's own privacy policy. If you never add a key, this path never runs.</p>
+    <p><strong>When the app itself sends an AI request.</strong> The app makes an AI request only in one of two ways, and the developer never receives the content or the response in either:</p>
+    <ul>
+      <li><strong>With your own key.</strong> When you have saved your own AI provider API key in Settings, each request goes directly from your device to the provider using your key. Your key is stored only in your device's Keychain, the request is billed to your own account, and the developer neither receives your key nor has any access to the content or the response. A saved key is always used first.</li>
+      <li><strong>With a subscription and no key.</strong> If you subscribe and have not saved a key, the app sends the requests marked below to Apple Intelligence on Private Cloud Compute, Apple's server-side model, instead. No key or AI account is needed. These requests count toward your daily Apple Intelligence limit; when the limit is reached, the feature stops until it resets. Parsing a whole manual still needs your own key.</li>
+    </ul>
+    <p>These are the cases in which the app itself transmits your content to an outside service:</p>
+    <ul>
+      <li><strong>Parse a manual.</strong> When you choose automatic parsing, the app sends that PDF to the provider to extract the maintenance schedule. Your own key only; this never goes to Apple.</li>
+      <li><strong>Identify an imported manual.</strong> This runs automatically on every manual you import while a key is saved, or, for a subscriber with no key, while <em>Identify imports with Apple Intelligence</em> is on in Settings &rsaquo; AI. The app sends the file's name and the text of its first few pages, and when the manual has no readable text, its first five pages (as a PDF to your provider, or as page images to Apple), so the service can tell what the document is and what equipment it names.</li>
+      <li><strong>Guess factory equipment.</strong> Off unless you turn it on in Boat Profile. When it is on, the app sends your boat's make, model and year, your Boat Type answers and the names of the checklist items, to your provider with your key or to Apple Private Cloud Compute for a subscriber with no key. Identifiers it recognizes in the make or model, such as serial numbers or hull IDs, are replaced with &bull;&bull;&bull;&bull; on your device first.</li>
+      <li><strong>Sort with AI (spreadsheet import).</strong> Only if you choose it for a tab on the <em>Sort your sheet with AI?</em> screen, which names where the rows go and, for Apple, how many requests it will send. The app sends that tab's name, its column names and its rows. Identifiers it recognizes, such as serial numbers, MMSI, hull IDs and beacon IDs, are replaced with &bull;&bull;&bull;&bull; on your device before anything is sent. The spreadsheet file itself is never uploaded. Choosing <em>On this device only</em> or <em>I'll sort it myself</em> sends nothing.</li>
+    </ul>
+    <p>What your provider does with the content is governed by that provider's own privacy policy. Requests to Apple Private Cloud Compute are governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>. If you never add a key and don't subscribe, none of this runs.</p>
 
     <p>PDF files are stored at the location you choose on your device, using a security-scoped bookmark. The app also stores a SHA-256 hash of the file in its local database for change detection.</p>
 
-    <h2>Camera</h2>
+    <h2 id="camera">Camera</h2>
     <p>When you add a spare part, you can optionally scan its packaging with the camera to fill in the manufacturer, name, and part number. The text and barcode recognition runs entirely on your device using Apple's on-device frameworks &mdash; the camera image is never uploaded for recognition. The photo you capture is attached to the part and is treated like any other photo (see iCloud sync and sharing above). Camera access requires your explicit permission.</p>
 
     <p>You can also photograph a data plate or a manual page to suggest facts about your boat. That text is read the same way, on your device. See Reading text from your records and photos below.</p>
 
     <p>Photos are re-encoded on your device when you save them, which removes their original metadata, including any GPS location. A photo that syncs to iCloud or to a crewmate carries no location.</p>
 
-    <h2>Reading text from your records and photos</h2>
+    <h2 id="reading-text-from-your-records-and-photos">Reading text from your records and photos</h2>
     <p>Found in Your Records suggests facts about your boat by reading your own logs, task notes, parts, schedules and manuals, and the text in a photo of a data plate or manual page if you add one. This reading happens entirely on your device. Photo text is recognized with Apple's on-device frameworks, and no AI model is used. Nothing is sent to Maintenance Crew or any other service, and a suggestion only becomes a fact if you keep it.</p>
 
-    <h2>Private facts</h2>
+    <h2 id="importing-a-marine-survey">Importing a marine survey</h2>
+    <p>Survey import reads a survey PDF entirely on your device. No AI model or other service is used, and nothing from the survey is sent to Maintenance Crew. While the import is in progress, the app keeps a copy of the PDF on your device only: it is excluded from device backups and iCloud sync, shown with names and identifiers masked, and deleted when the import ends or the boat is deleted. The facts, systems, jobs and Boat Projects you choose to import are stored like any others, and sync if you use iCloud sync or share the boat.</p>
+
+    <h2 id="systems-aboard-photos">Systems Aboard photos</h2>
+    <p>In Systems Aboard you can add a photo of an equipment nameplate or a breaker panel to suggest systems. The text in the photo is recognized on your device with Apple's on-device frameworks, and the photo itself is not saved. A make, model or serial number it finds is saved to the system only when you tap Save, and a serial number is never shown on the photo screen or written to the app's logs.</p>
+
+    <h2 id="private-facts">Private facts</h2>
     <p>You can mark any fact Private, and identifiers such as a hull ID, MMSI, registration or beacon ID found in your records are suggested as Private automatically. Private keeps a value out of Spotlight, out of what you send with Share, out of crewmate activity notices, and out of Siri answers until you tap Show. Private does not hide a value from crewmates: it still syncs to everyone you share that boat with, and they can see it in the app.</p>
 
-    <h2>Ask and Apple Intelligence</h2>
+    <h2 id="ask-and-apple-intelligence">Ask and Apple Intelligence</h2>
     <p>On devices with Apple Intelligence, Ask Maintenance Crew answers questions about your boat inside the app. Answers are built from your own records on the device, and Apple's on-device model writes only the one-line headline. Nothing you ask, and nothing in your records, is sent to Maintenance Crew or to any third party. "Asked lately" keeps your recent questions for each boat on this device only; it is never synced. On devices without Apple Intelligence, Ask does not appear.</p>
 
-    <h2>Siri and Shortcuts</h2>
+    <h2 id="siri-and-shortcuts">Siri and Shortcuts</h2>
     <p>You can ask Siri about your boat's facts and maintenance history, or tell Siri a new fact. The app answers from the records on your device; your request itself is handled by Apple under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>, and nothing is sent to Maintenance Crew. A Private value is never spoken or shown in a Siri answer: the answer asks you to tap Show, which iOS requires you to authenticate before the value appears. Telling Siri a new fact requires your device to be unlocked.</p>
 
-    <h2>Spotlight</h2>
+    <h2 id="spotlight">Spotlight</h2>
     <p>The facts you keep about your boats are added to your device's Spotlight index so you can search them from the Home Screen. The index lives on your device. Private facts are never indexed, and neither is any fact that looks like a hull ID, MMSI, registration or beacon ID. Suggested, dismissed and replaced values are not indexed either.</p>
 
-    <h2>Notifications</h2>
+    <h2 id="notifications">Notifications</h2>
     <p>Maintenance Crew can send local notifications for low stock and upcoming maintenance if you turn those options on in Settings. These are scheduled and delivered on your device by the system; no notification content is transmitted to any server operated by Maintenance Crew. Notifications require your explicit permission.</p>
 
-    <h2>Calendar</h2>
+    <h2 id="calendar">Calendar</h2>
     <p>If you enable calendar sync, the app adds your boat's service and expiry dates to Apple Calendar using write-only calendar access, which you grant explicitly. The app only adds, updates, and removes the events it creates; it does not read your existing calendar. Exporting a calendar file instead needs no permission and transmits nothing.</p>
 
-    <h2>App configuration</h2>
+    <h2 id="app-configuration">App configuration</h2>
     <p>The app fetches a small configuration file from <code>maintenancecrew.app/api/v1/models.json</code> on launch to keep the AI Assistant prompt current. This request contains no personal data or user identifiers. The configuration is cached on your device for up to 24 hours, and a built-in fallback is used if the request fails.</p>
 
-    <h2>Subscription</h2>
+    <h2 id="subscription">Subscription</h2>
     <p>Maintenance Crew is a paid annual subscription managed through Apple's App Store. Payment is processed entirely by Apple. Maintenance Crew does not receive or store your payment information. Your subscription status is verified on-device using Apple's StoreKit framework; no purchase data is transmitted to any server operated by Maintenance Crew.</p>
 
     <p>The app uses Apple's system Keychain to store a tamper-resistant timestamp used to implement a fair offline grace window for subscribers who are temporarily without internet access.</p>
 
     <p>Subscription purchases are governed by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Apple's Standard End User License Agreement</a> and <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.</p>
 
-    <h2>No analytics or advertising</h2>
+    <h2 id="no-analytics-or-advertising">No analytics or advertising</h2>
     <p>Maintenance Crew does not include any analytics SDKs, crash-reporting services, advertising SDKs, or behavioral tracking. The app's privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares <code>NSPrivacyTracking: false</code> and no tracking domains.</p>
 
-    <h2>Summary of data flows</h2>
+    <h2 id="summary-of-data-flows">Summary of data flows</h2>
     <ul>
       <li><strong>Apple iCloud Backup</strong> &mdash; your device data may be included in Apple's encrypted iCloud Backup if you have that feature enabled. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple iCloud Sync (optional)</strong> &mdash; your app data, including photos, is stored in your own iCloud private database when you enable the optional sync feature. The values of your boat's facts are end-to-end encrypted. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple CloudKit sharing (optional)</strong> &mdash; when you share a boat with a crewmate, that one boat's data, including its photos, is transmitted through iCloud to the people you invite. Private and invite-only. Governed by Apple's Privacy Policy.</li>
-      <li><strong>Your chosen AI provider (optional)</strong> &mdash; only if you add your own API key, the app sends a PDF manual you choose to that provider using your key to parse it automatically. Governed by that provider's privacy policy.</li>
+      <li><strong>Your chosen AI provider (optional)</strong> &mdash; only if you add your own API key, the app uses that key to send the provider a PDF manual you parse, the name and first pages of each manual you import, your boat's make, model and year if you turn on Guess factory equipment, and the rows of a spreadsheet tab you choose to sort with AI (recognized identifiers replaced on your device first). Governed by that provider's privacy policy.</li>
+      <li><strong>Apple Intelligence on Private Cloud Compute (optional, subscribers only)</strong> &mdash; only for a subscriber with no key saved, the app sends Apple the name and first pages of each manual you import (while <em>Identify imports with Apple Intelligence</em> is on), your boat's make, model and year if you turn on Guess factory equipment, and the rows of a spreadsheet tab you choose to sort with AI (recognized identifiers replaced on your device first). Never a manual to parse. Requests count toward your daily Apple Intelligence limit. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple Siri (optional)</strong> &mdash; when you ask Siri about your boat or tell it a fact, Apple handles the request; the answer comes from the records on your device, and Private values are withheld until you tap Show. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple MapKit reverse geocoding</strong> &mdash; GPS coordinates are sent to Apple's servers to resolve place names, only when you record a Ship's Log entry with location enabled. Governed by Apple's Privacy Policy.</li>
       <li><strong>Apple Calendar (optional)</strong> &mdash; if you enable calendar sync, service and expiry dates are written to Apple Calendar with write-only access you grant. Governed by Apple's Privacy Policy.</li>
@@ -107,13 +135,12 @@
     </ul>
     <p>Apart from the optional flows listed above &mdash; each of which you turn on yourself &mdash; no other data leaves your device. Ask, Spotlight indexing, and reading text from your records and photos all run on your device and send nothing anywhere.</p>
 
-    <h2>Contact</h2>
+    <h2 id="contact">Contact</h2>
     <p>For questions about this privacy policy, contact <a href="mailto:privacy@maintenancecrew.app">privacy@maintenancecrew.app</a>.</p>
-
-    <footer>
-      <p><a href="index.html">Maintenance Crew</a> &mdash; <a href="about.html">About</a> &mdash; <a href="support.html">Support</a></p>
-      <p>&copy; 2026 Maintenance Crew</p>
-    </footer>
-  </div>
+<!-- /page-body -->
+</main>
+</div>
+</div>
+<div class="formal-foot"><footer class="foot"><div class="wrap"><span>&copy; 2026 Maintenance Crew &middot; Built in Seattle</span><nav><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Terms</a><a href="mailto:privacy@maintenancecrew.app">Contact</a></nav></div></footer></div>
 </body>
 </html>
